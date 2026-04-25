@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+dist/
+*.egg-info/
+# IDE and workspace settings
+.vscode/
+.roo/
+# Test caches
+.pytest_cache/
+.mypy_cache/
